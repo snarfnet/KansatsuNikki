@@ -1,0 +1,50 @@
+name: KansatsuNikki
+options:
+  bundleIdPrefix: com.tokyonasu
+  deploymentTarget:
+    iOS: "17.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    PRODUCT_BUNDLE_IDENTIFIER: com.tokyonasu.KansatsuNikki
+    DEVELOPMENT_TEAM: 83VGKGSQUH
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  KansatsuNikki:
+    type: application
+    platform: iOS
+    sources: [KansatsuNikki]
+    settings:
+      base:
+        INFOPLIST_FILE: KansatsuNikki/Info.plist
+        PRODUCT_NAME: KansatsuNikki
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: KansatsuNikki/Info.plist
+      properties:
+        CFBundleName: KansatsuNikki
+        CFBundleDisplayName: かんさつ日記
+        CFBundleDevelopmentRegion: ja
+        CFBundleLocalizations: [ja, en]
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        NSCameraUsageDescription: 植物の写真をとって観察日記にきろくするためにカメラをつかいます。/ Used to take photos of your plant for the observation diary.
+        NSPhotoLibraryUsageDescription: 観察日記に写真をえらんで追加するためにライブラリをつかいます。/ Used to add photos from your library to the diary.
+        NSPhotoLibraryAddUsageDescription: 観察日記のPDFや写真をほぞんするためにライブラリをつかいます。/ Used to save diary photos to your library.
+        NSLocationWhenInUseUsageDescription: きろくした日の天気と気温を自動でとりこむために位置情報をつかいます。/ Used to auto-fill the weather and temperature for each record.
+        UILaunchScreen:
+          UIColorName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
