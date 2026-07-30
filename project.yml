@@ -35,10 +35,10 @@ targets:
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         LSRequiresIPhoneOS: true
         ITSAppUsesNonExemptEncryption: false
-        NSCameraUsageDescription: 植物の写真をとって観察日記にきろくするためにカメラをつかいます。/ Used to take photos of your plant for the observation diary.
-        NSPhotoLibraryUsageDescription: 観察日記に写真をえらんで追加するためにライブラリをつかいます。/ Used to add photos from your library to the diary.
-        NSPhotoLibraryAddUsageDescription: 観察日記のPDFや写真をほぞんするためにライブラリをつかいます。/ Used to save diary photos to your library.
-        NSLocationWhenInUseUsageDescription: きろくした日の天気と気温を自動でとりこむために位置情報をつかいます。/ Used to auto-fill the weather and temperature for each record.
+        NSCameraUsageDescription: 植物の写真をとって観察日記にきろくするためにカメラをつかいます。
+        NSPhotoLibraryUsageDescription: 観察日記に写真をえらんで追加するためにライブラリをつかいます。
+        NSPhotoLibraryAddUsageDescription: 観察日記のPDFや写真をほぞんするためにライブラリをつかいます。
+        NSLocationWhenInUseUsageDescription: きろくした日の天気と気温を自動でとりこむために位置情報をつかいます。
         UILaunchScreen:
           UIColorName: ""
         UISupportedInterfaceOrientations:

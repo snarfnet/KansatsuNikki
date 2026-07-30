@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "かんさつ日記";
+"NSCameraUsageDescription" = "植物の写真をとって観察日記にきろくするためにカメラをつかいます。";
+"NSPhotoLibraryUsageDescription" = "観察日記に写真をえらんで追加するためにライブラリをつかいます。";
+"NSPhotoLibraryAddUsageDescription" = "観察日記のPDFや写真をほぞんするためにライブラリをつかいます。";
+"NSLocationWhenInUseUsageDescription" = "きろくした日の天気と気温を自動でとりこむために位置情報をつかいます。";

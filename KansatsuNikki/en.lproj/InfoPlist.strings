@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Observation Diary";
+"NSCameraUsageDescription" = "Used to take a photo of your plant for the observation diary.";
+"NSPhotoLibraryUsageDescription" = "Used to add photos from your library to the diary.";
+"NSPhotoLibraryAddUsageDescription" = "Used to save diary PDFs and photos to your library.";
+"NSLocationWhenInUseUsageDescription" = "Used to auto-fill the weather and temperature for each record.";
